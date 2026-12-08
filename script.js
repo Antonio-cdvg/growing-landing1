@@ -361,73 +361,73 @@ const projects = [
         id: 1, title: "Creative Studio",
         description: "Лендинг креативного агентства с крупным hero-блоком и портфолио команды.",
         category: "landing", technologies: ["HTML", "CSS"],
-        rating: 5, year: 2025, 
+        rating: 5, year: 2025, image: "images/project-01.svg"
     },
     {
         id: 2, title: "Coffee Bloom",
         description: "Одностраничный сайт кофейни: меню, галерея и интерактивная карта зала.",
         category: "landing", technologies: ["HTML", "CSS", "JavaScript"],
-        rating: 4, year: 2024, 
+        rating: 4, year: 2024, image: "images/project-02.svg"
     },
     {
         id: 3, title: "Travel Kyrgyzstan",
         description: "Туристический лендинг с маршрутами по Иссык-Кулю и Тянь-Шаню.",
         category: "landing", technologies: ["HTML", "CSS"],
-        rating: 4, year: 2026, 
+        rating: 4, year: 2026, image: "images/project-03.svg"
     },
     {
         id: 4, title: "Fitness Pulse",
         description: "Лендинг фитнес-клуба с расписанием тренировок и калькулятором абонемента.",
         category: "landing", technologies: ["HTML", "CSS", "JavaScript"],
-        rating: 3, year: 2023, 
+        rating: 3, year: 2023, image: "images/project-04.svg"
     },
     {
         id: 5, title: "Book Corner",
         description: "Интернет-магазин книг с каталогом, карточками товаров и корзиной.",
         category: "shop", technologies: ["HTML", "CSS", "JavaScript"],
-        rating: 4, year: 2025, 
+        rating: 4, year: 2025, image: "images/project-05.svg"
     },
     {
         id: 6, title: "Sneaker Drop",
         description: "Магазин кроссовок с фильтрами по размеру и динамическим каталогом.",
         category: "shop", technologies: ["HTML", "CSS", "JavaScript", "React"],
-        rating: 5, year: 2026, 
+        rating: 5, year: 2026, image: "images/project-06.svg"
     },
     {
         id: 7, title: "Eco Market",
         description: "Витрина эко-товаров с адаптивной сеткой и страницей оформления заказа.",
         category: "shop", technologies: ["HTML", "CSS"],
-        rating: 3, year: 2024, 
+        rating: 3, year: 2024, image: "images/project-07.svg"
     },
     {
         id: 8, title: "Tech Gadgets",
         description: "Магазин электроники со сравнением товаров и избранным.",
         category: "shop", technologies: ["HTML", "CSS", "JavaScript", "React"],
-        rating: 4, year: 2025,
+        rating: 4, year: 2025, image: "images/project-08.svg"
     },
     {
         id: 9, title: "Task Planner",
         description: "Планировщик задач с категориями, отметкой выполнения и счётчиком.",
         category: "app", technologies: ["HTML", "CSS", "JavaScript"],
-        rating: 5, year: 2025, 
+        rating: 5, year: 2025, image: "images/project-09.svg"
     },
     {
         id: 10, title: "Weather Now",
         description: "Приложение погоды с прогнозом на неделю и переключением единиц.",
         category: "app", technologies: ["HTML", "CSS", "JavaScript", "React"],
-        rating: 4, year: 2026, 
+        rating: 4, year: 2026, image: "images/project-10.svg"
     },
     {
         id: 11, title: "Budget Tracker",
         description: "Трекер личных расходов с диаграммой по категориям и месячным лимитом.",
         category: "app", technologies: ["HTML", "CSS", "JavaScript", "React"],
-        rating: 5, year: 2024, 
+        rating: 5, year: 2024, image: "images/project-11.svg"
     },
     {
         id: 12, title: "Quiz Master",
         description: "Викторина с таймером, подсчётом баллов и итоговой таблицей результатов.",
         category: "app", technologies: ["HTML", "CSS", "JavaScript"],
-        rating: 3, year: 2023, 
+        rating: 3, year: 2023, image: "images/project-12.svg"
     }
 ];
 
@@ -478,22 +478,6 @@ const countElement = document.querySelector("#count");
 const emptyState = document.querySelector("#empty-state");
 const showMoreButton = document.querySelector("#show-more");
 
-// это для фото в карточках
-// Получаем шаблон с изображениями из HTML
-const imageSources = document.querySelector("#project-image-sources");
-
-// Функция получения пути к изображению по ID проекта
-function getProjectImage(projectId) {
-    const imageSource = imageSources.content.querySelector(
-        `[data-project-id="${projectId}"]`
-    );
-
-    if (imageSource) {
-        return imageSource.getAttribute("src");
-    }
-
-    return "";
-}
 // ---------- Задание 07. Одна функция создаёт одну карточку ----------
 function createProjectCard(project) {
     const card = document.createElement("article");
@@ -502,13 +486,11 @@ function createProjectCard(project) {
     const art = document.createElement("div");
     art.classList.add("project-art");
 
-const image = document.createElement("img");
-
-image.src = getProjectImage(project.id);
-image.alt = `Превью проекта «${project.title}»`;
-image.loading = "lazy";
-
-art.appendChild(image);
+    const image = document.createElement("img");
+    image.src = project.image;
+    image.alt = `Превью проекта «${project.title}»`;
+    image.loading = "lazy";
+    art.appendChild(image);
 
     const body = document.createElement("div");
     body.classList.add("project-body");
@@ -668,32 +650,119 @@ showMoreButton.addEventListener("click", showMore);
 // Начальный вызов после подключения событий.
 updateProjects();
 
-// 2 commit
-// =================================
-// ЛАБОРАТОРНАЯ №13. REGEXP
-// =================================
 
-// Проверка имени
-const namePattern = /^[А-ЯЁа-яёA-Za-z\s-]{2,40}$/;
+// =========================================================
+// ЛАБОРАТОРНАЯ №13. Формы, RegExp, валидация, поиск
+// =========================================================
 
-// Проверка email
-const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+// ---------- Задания 02–04. Поиск по title, description и technologies ----------
+const searchInput = document.querySelector("#project-search");
+const searchClear = document.querySelector("#search-clear");
 
-// Проверка телефона Кыргызстана
-const phonePattern = /^\+996\s?\(?\d{3}\)?\s?\d{3}-?\d{3}$/;
+function searchProjects(projects, query = "") {
+    query = query.trim().toLowerCase();
 
-
-// Функция проверки имени
-function validateName(name) {
-    return namePattern.test(name.trim());
+    // Пустой запрос: includes("") всегда true — возвращаются все проекты.
+    // filter() создаёт новый массив, исходный не меняется.
+    return projects.filter(project =>
+        project.title.toLowerCase().includes(query) ||
+        project.description.toLowerCase().includes(query) ||
+        project.technologies.some(tech => tech.toLowerCase().includes(query))
+    );
 }
 
-// Функция проверки email
-function validateEmail(email) {
-    return emailPattern.test(email.trim());
+// Задание 05. Любое изменение запроса сбрасывает limit до 4.
+searchInput.addEventListener("input", () => {
+    query = searchInput.value;
+    limit = PAGE_SIZE;
+    updateProjects();
+});
+
+searchClear.addEventListener("click", () => {
+    searchInput.value = "";
+    query = "";
+    limit = PAGE_SIZE;
+    updateProjects();
+    searchInput.focus();
+});
+
+// ---------- Задание 06. Ссылки на элементы формы ----------
+const contactForm = document.querySelector("#contact-form");
+const nameField = document.querySelector("#contact-name");
+const emailField = document.querySelector("#contact-email");
+const phoneField = document.querySelector("#contact-phone");
+const serviceField = document.querySelector("#contact-service");
+const messageField = document.querySelector("#contact-message");
+const agreeField = document.querySelector("#contact-agree");
+
+const nameError = document.querySelector("#name-error");
+const emailError = document.querySelector("#email-error");
+const phoneError = document.querySelector("#phone-error");
+const serviceError = document.querySelector("#service-error");
+const messageError = document.querySelector("#message-error");
+const agreeError = document.querySelector("#agree-error");
+
+const messageCount = document.querySelector("#message-count");
+const formFeedback = document.querySelector("#form-feedback");
+
+// Регулярные выражения (без флага g, чтобы test() не менял lastIndex).
+const nameRe = /^[\p{L}]+(?:[ -][\p{L}]+)*$/u;
+const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const phoneRe = /^\+996\d{9}$/;
+
+// Показ результата проверки: текст ошибки, классы invalid/valid, aria-invalid.
+function showResult(input, error, message) {
+    error.textContent = message;
+    input.classList.toggle("invalid", message !== "");
+    input.classList.toggle("valid", message === "");
+    input.setAttribute("aria-invalid", String(message !== ""));
+    return message === "";
 }
 
-// Функция проверки телефона
-function validatePhone(phone) {
-    return phonePattern.test(phone.trim());
+// ---------- Задание 08. Валидация имени ----------
+function validateName() {
+    const value = nameField.value.trim();
+    let message = "";
+
+    if (value === "") {
+        message = "Введите имя";
+    } else if (value.length < 2) {
+        message = "Имя должно содержать минимум 2 символа";
+    } else if (value.length > 50) {
+        message = "Имя не должно превышать 50 символов";
+    } else if (!nameRe.test(value)) {
+        message = "Допустимы только буквы, пробел и дефис";
+    }
+
+    return showResult(nameField, nameError, message);
 }
+
+// ---------- Задание 09. Валидация email ----------
+function validateEmail() {
+    const value = emailField.value.trim();
+    let message = "";
+
+    if (value === "") {
+        message = "Введите email";
+    } else if (!emailRe.test(value)) {
+        message = "Введите корректный email";
+    }
+
+    return showResult(emailField, emailError, message);
+}
+
+// ---------- Задание 10. Валидация телефона ----------
+function validatePhone() {
+    // Убираем пробелы, скобки и дефисы, затем проверяем +996 и ровно 9 цифр.
+    const phone = phoneField.value.trim().replace(/[\s()-]/g, "");
+    let message = "";
+
+    if (phone === "") {
+        message = "Введите номер телефона";
+    } else if (!phoneRe.test(phone)) {
+        message = "Введите номер в формате +996 (700) 123-456";
+    }
+
+    return showResult(phoneField, phoneError, message);
+}
+
