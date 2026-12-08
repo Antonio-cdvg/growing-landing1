@@ -766,3 +766,97 @@ function validatePhone() {
     return showResult(phoneField, phoneError, message);
 }
 
+// ---------- Задание 11. Маска телефона ----------
+function formatPhone(rawValue) {
+    // 1. Оставляем только цифры (в том числе из вставленного текста).
+    let digits = rawValue.replace(/\D/g, "");
+
+    // 2. Если есть код страны 996 — отделяем его, чтобы не дублировать.
+    if (digits.startsWith("996")) {
+        digits = digits.slice(3);
+    }
+
+    // 3. Национальная часть — не больше 9 цифр.
+    digits = digits.slice(0, 9);
+
+    // 4. Очистка поля: нет цифр — нет и префикса.
+    if (digits === "") {
+        return "";
+    }
+
+    // 5. Формируем строку по мере ввода: удаление работает, т.к. разделители
+    //    добавляются только тогда, когда за ними уже есть цифры.
+    let result = `+996 (${digits.slice(0, 3)}`;
+    if (digits.length > 3) result += `) ${digits.slice(3, 6)}`;
+    if (digits.length > 6) result += `-${digits.slice(6, 9)}`;
+
+    return result;
+}
+
+phoneField.addEventListener("input", () => {
+    phoneField.value = formatPhone(phoneField.value);
+});
+
+// ---------- Задание 12. Остальные поля и счётчик ----------
+function validateService() {
+    const message = serviceField.value === "" ? "Выберите услугу" : "";
+    return showResult(serviceField, serviceError, message);
+}
+
+function validateMessage() {
+    const length = messageField.value.trim().length;
+    let message = "";
+
+    if (length === 0) {
+        message = "Введите сообщение";
+    } else if (length < 10) {
+        message = "Сообщение должно содержать минимум 10 символов";
+    } else if (length > 500) {
+        message = "Сообщение не должно превышать 500 символов";
+    }
+
+    return showResult(messageField, messageError, message);
+}
+
+function validateAgreement() {
+    const message = agreeField.checked ? "" : "Необходимо согласие на обработку данных";
+    return showResult(agreeField, agreeError, message);
+}
+
+function updateMessageCounter() {
+    messageCount.textContent = messageField.value.length; // фактическая длина
+}
+
+messageField.addEventListener("input", updateMessageCounter);
+
+// Поле уже помечено ошибкой — перепроверяем его по мере исправления.
+function revalidateOnInput(field, validate, eventName = "input") {
+    field.addEventListener(eventName, () => {
+        if (field.classList.contains("invalid")) {
+            validate();
+        }
+    });
+}
+
+revalidateOnInput(nameField, validateName);
+revalidateOnInput(emailField, validateEmail);
+revalidateOnInput(phoneField, validatePhone);
+revalidateOnInput(messageField, validateMessage);
+revalidateOnInput(serviceField, validateService, "change");
+revalidateOnInput(agreeField, validateAgreement, "change");
+
+// Очистка стилей, ошибок и счётчика после успешной отправки.
+function resetFormState() {
+    const fields = [nameField, emailField, phoneField, serviceField, messageField, agreeField];
+    const errors = [nameError, emailError, phoneError, serviceError, messageError, agreeError];
+
+    fields.forEach(field => {
+        field.classList.remove("valid", "invalid");
+        field.removeAttribute("aria-invalid");
+    });
+    errors.forEach(error => {
+        error.textContent = "";
+    });
+
+    updateMessageCounter();
+}
