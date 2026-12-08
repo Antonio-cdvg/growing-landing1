@@ -860,3 +860,54 @@ function resetFormState() {
 
     updateMessageCounter();
 }
+// ---------- Задания 07 и 13. Один обработчик submit ----------
+contactForm.addEventListener("submit", event => {
+    event.preventDefault();
+    formFeedback.textContent = "";
+    formFeedback.classList.remove("is-error", "is-success");
+
+    // Каждая проверка вызывается отдельно, чтобы все ошибки были видны сразу.
+    const isNameValid = validateName();
+    const isEmailValid = validateEmail();
+    const isPhoneValid = validatePhone();
+    const isServiceValid = validateService();
+    const isMessageValid = validateMessage();
+    const isAgreeValid = validateAgreement();
+
+    const isFormValid = isNameValid && isEmailValid && isPhoneValid &&
+        isServiceValid && isMessageValid && isAgreeValid;
+
+    if (!isFormValid) {
+        formFeedback.textContent = "Исправьте ошибки в форме.";
+        formFeedback.classList.add("is-error");
+        contactForm.querySelector(".invalid").focus();
+        return; // форму при ошибке не очищаем
+    }
+
+    // Сбор данных: ключи совпадают с атрибутами name (только тестовые данные).
+    const data = Object.fromEntries(new FormData(contactForm));
+    console.log("Данные формы (локальная обработка):", data);
+
+    formFeedback.textContent =
+        `Спасибо, ${data.name}! Заявка принята и обработана локально, без сервера.`;
+    formFeedback.classList.add("is-success");
+
+    contactForm.reset();   // значения полей
+    resetFormState();      // стили, ошибки, счётчик
+});
+
+// ---------- Задание 14. Связь карточек услуг с формой ----------
+const servicesList = document.querySelector("#services-list");
+
+servicesList.addEventListener("click", event => {
+    const orderButton = event.target.closest(".order-btn");
+    if (!orderButton) return;
+
+    serviceField.value = orderButton.dataset.service; // совпадает с option.value
+    if (serviceField.classList.contains("invalid")) {
+        validateService();
+    }
+
+    contactForm.scrollIntoView({ behavior: "smooth", block: "center" });
+    nameField.focus({ preventScroll: true });
+});
