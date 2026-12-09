@@ -37,3 +37,11 @@ Growing Landing - учебный проект сайта-портфолио, с�
 git add .
 git commit -m "Описание изменений"
 git push origin main
+
+git init
+git add .
+git commit -m "Первый коммит"
+git branch -M main
+git remote add origin ССЫЛКА_НА_GITHUB
+git push -u origin main
+cd Growing-Landing
