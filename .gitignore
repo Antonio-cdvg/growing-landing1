@@ -1,0 +1,13 @@
+# Системные файлы Windows
+Thumbs.db
+Desktop.ini
+
+# Файлы macOS
+.DS_Store
+
+# Зависимости Node.js (если появятся)
+node_modules/
+
+# Временные файлы редакторов
+*.tmp
+*.log
