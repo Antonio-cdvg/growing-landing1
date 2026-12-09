@@ -650,12 +650,9 @@ showMoreButton.addEventListener("click", showMore);
 // Начальный вызов после подключения событий.
 updateProjects();
 
-
-// =========================================================
 // ЛАБОРАТОРНАЯ №13. Формы, RegExp, валидация, поиск
-// =========================================================
 
-// ---------- Задания 02–04. Поиск по title, description и technologies ----------
+//  02–04 Поиск по title description и technologies
 const searchInput = document.querySelector("#project-search");
 const searchClear = document.querySelector("#search-clear");
 
@@ -671,7 +668,7 @@ function searchProjects(projects, query = "") {
     );
 }
 
-// Задание 05. Любое изменение запроса сбрасывает limit до 4.
+// Задание 5. Любое изменение запроса сбрасывает limit до 4.
 searchInput.addEventListener("input", () => {
     query = searchInput.value;
     limit = PAGE_SIZE;
@@ -686,7 +683,7 @@ searchClear.addEventListener("click", () => {
     searchInput.focus();
 });
 
-// ---------- Задание 06. Ссылки на элементы формы ----------
+// Задание 06. Ссылки на элементы формы
 const contactForm = document.querySelector("#contact-form");
 const nameField = document.querySelector("#contact-name");
 const emailField = document.querySelector("#contact-email");
@@ -705,7 +702,7 @@ const agreeError = document.querySelector("#agree-error");
 const messageCount = document.querySelector("#message-count");
 const formFeedback = document.querySelector("#form-feedback");
 
-// Регулярные выражения (без флага g, чтобы test() не менял lastIndex).
+// Регулярные выражения без флага g, чтобы test() не менял lastIndex.
 const nameRe = /^[\p{L}]+(?:[ -][\p{L}]+)*$/u;
 const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const phoneRe = /^\+996\d{9}$/;
@@ -719,7 +716,7 @@ function showResult(input, error, message) {
     return message === "";
 }
 
-// ---------- Задание 08. Валидация имени ----------
+// Задание 08 Валидация имени
 function validateName() {
     const value = nameField.value.trim();
     let message = "";
@@ -737,7 +734,7 @@ function validateName() {
     return showResult(nameField, nameError, message);
 }
 
-// ---------- Задание 09. Валидация email ----------
+// Задание 09 Валидация email 
 function validateEmail() {
     const value = emailField.value.trim();
     let message = "";
@@ -751,7 +748,7 @@ function validateEmail() {
     return showResult(emailField, emailError, message);
 }
 
-// ---------- Задание 10. Валидация телефона ----------
+// Задание 10 Валидация телефона
 function validatePhone() {
     // Убираем пробелы, скобки и дефисы, затем проверяем +996 и ровно 9 цифр.
     const phone = phoneField.value.trim().replace(/[\s()-]/g, "");
@@ -766,26 +763,26 @@ function validatePhone() {
     return showResult(phoneField, phoneError, message);
 }
 
-// ---------- Задание 11. Маска телефона ----------
+// Задание 11. Маска телефона
 function formatPhone(rawValue) {
     // 1. Оставляем только цифры (в том числе из вставленного текста).
     let digits = rawValue.replace(/\D/g, "");
 
-    // 2. Если есть код страны 996 — отделяем его, чтобы не дублировать.
+    // 2. Если есть код страны 996 - отделяем его, чтобы не дублировать.
     if (digits.startsWith("996")) {
         digits = digits.slice(3);
     }
 
-    // 3. Национальная часть — не больше 9 цифр.
+    // 3. Национальная часть - не больше 9 цифр.
     digits = digits.slice(0, 9);
 
-    // 4. Очистка поля: нет цифр — нет и префикса.
+    // 4. Очистка поля: нет цифр - нет и префикса.
     if (digits === "") {
         return "";
     }
 
-    // 5. Формируем строку по мере ввода: удаление работает, т.к. разделители
-    //    добавляются только тогда, когда за ними уже есть цифры.
+    // 5. Формируем строку по мере ввода: удаление работает, т.к разделители
+    //    добавляются только тогда, когда за ними уже есть цифры
     let result = `+996 (${digits.slice(0, 3)}`;
     if (digits.length > 3) result += `) ${digits.slice(3, 6)}`;
     if (digits.length > 6) result += `-${digits.slice(6, 9)}`;
@@ -797,7 +794,7 @@ phoneField.addEventListener("input", () => {
     phoneField.value = formatPhone(phoneField.value);
 });
 
-// ---------- Задание 12. Остальные поля и счётчик ----------
+// Задание 12. Остальные поля и счётчик
 function validateService() {
     const message = serviceField.value === "" ? "Выберите услугу" : "";
     return showResult(serviceField, serviceError, message);
@@ -829,7 +826,7 @@ function updateMessageCounter() {
 
 messageField.addEventListener("input", updateMessageCounter);
 
-// Поле уже помечено ошибкой — перепроверяем его по мере исправления.
+// Поле уже помечено ошибкой - перепроверяем его по мере исправления.
 function revalidateOnInput(field, validate, eventName = "input") {
     field.addEventListener(eventName, () => {
         if (field.classList.contains("invalid")) {
@@ -860,7 +857,7 @@ function resetFormState() {
 
     updateMessageCounter();
 }
-// ---------- Задания 07 и 13. Один обработчик submit ----------
+//Задания 07 и 13. Один обработчик submit
 contactForm.addEventListener("submit", event => {
     event.preventDefault();
     formFeedback.textContent = "";
@@ -896,7 +893,7 @@ contactForm.addEventListener("submit", event => {
     resetFormState();      // стили, ошибки, счётчик
 });
 
-// ---------- Задание 14. Связь карточек услуг с формой ----------
+//Задание 14. Связь карточек услуг с формой
 const servicesList = document.querySelector("#services-list");
 
 servicesList.addEventListener("click", event => {
