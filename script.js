@@ -893,18 +893,44 @@ contactForm.addEventListener("submit", event => {
     resetFormState();      // стили, ошибки, счётчик
 });
 
-//Задание 14. Связь карточек услуг с формой
+
+// Задание 14. Связь карточек услуг с формой
 const servicesList = document.querySelector("#services-list");
 
 servicesList.addEventListener("click", event => {
     const orderButton = event.target.closest(".order-btn");
     if (!orderButton) return;
 
-    serviceField.value = orderButton.dataset.service; // совпадает с option.value
+    // Выбираем услугу
+    serviceField.value = orderButton.dataset.service;
+
+    // Автоматически заполняем сообщение
+    const serviceMessages = {
+        landing: "Здравствуйте! Я хочу создать сайт в формате лендинга.",
+        responsive: "Здравствуйте! Мне нужна адаптивная вёрстка сайта.",
+        interactive: "Здравствуйте! Я хочу добавить интерактивность на сайт.",
+        webapp: "Здравствуйте! Я хочу создать веб-приложение."
+    };
+
+    messageField.value = serviceMessages[serviceField.value] || "";
+
+    // Обновляем счётчик символов
+    updateMessageCounter();
+
+    // Проверяем заполненные поля, если ранее были ошибки
     if (serviceField.classList.contains("invalid")) {
         validateService();
     }
 
-    contactForm.scrollIntoView({ behavior: "smooth", block: "center" });
+    if (messageField.classList.contains("invalid")) {
+        validateMessage();
+    }
+
+    // Переходим к контактной форме
+    contactForm.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
     nameField.focus({ preventScroll: true });
 });
