@@ -207,13 +207,8 @@ function showStats() {
 }
 
 
-
-
-// =========================================================
 // ЛАБОРАТОРНАЯ №14. Ключи хранилища и вспомогательные функции
-// =========================================================
-// Все обращения к Storage идут через эти функции: если браузер запретил
-// хранилище или в нём лежит повреждённый JSON, сайт всё равно работает.
+
 const THEME_KEY = "theme";
 const FILTERS_KEY = "filters";
 const FAVORITES_KEY = "favorites";
@@ -258,7 +253,36 @@ function loadJSON(key, fallback) {
     }
 }
 
-// Задание 03. Тема сохраняется в LocalStorage и восстанавливается при загрузке.
+// Задание 02. Демонстрация методов LocalStorage.
+function testLocalStorageMethods() {
+    try {
+        console.group("Проверка методов LocalStorage");
+
+        // Получаем количество сохранённых ключей
+        console.log("Количество ключей:", localStorage.length);
+
+        // Перебираем все ключи
+        for (let index = 0; index < localStorage.length; index++) {
+            console.log(
+                `Ключ №${index + 1}:`,
+                localStorage.key(index)
+            );
+        }
+
+        // Получаем значение по ключу
+        console.log(
+            "Текущая тема:",
+            localStorage.getItem(THEME_KEY)
+        );
+
+        console.groupEnd();
+
+    } catch (error) {
+        console.warn("Ошибка LocalStorage:", error);
+    }
+}
+
+// Задание 03 Тема сохраняется в LocalStorage и восстанавливается при загрузке.
 function setupTheme() {
     const themeButton = document.querySelector("#theme-toggle");
     if (!themeButton) return;
@@ -445,6 +469,7 @@ renderSkills(developer.skills);
 renderServices(developer.services);
 showStats();
 setupTheme();
+testLocalStorageMethods();
 setupFAQ();
 setupReviewSlider();
 setupAutoSlider();
@@ -534,6 +559,26 @@ const projects = [
         rating: 3, year: 2023, image: "images/project-12.svg"
     }
 ];
+
+
+// Берём изображения из HTML
+const projectImageTemplate = document.querySelector("#project-image-sources");
+
+if (projectImageTemplate) {
+    const projectImageElements =
+        projectImageTemplate.content.querySelectorAll("img[data-project-id]");
+
+    projectImageElements.forEach(imageElement => {
+        const projectId = Number(imageElement.dataset.projectId);
+
+        const project = projects.find(item => item.id === projectId);
+
+        if (project) {
+            project.image = imageElement.getAttribute("src");
+        }
+    });
+}
+
 
 //Методы массивов вывод в консоль
 //map(): новый массив названий; исходные объекты не меняются.
