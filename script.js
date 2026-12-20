@@ -765,35 +765,39 @@ function validatePhone() {
 
 // Задание 11. Маска телефона
 function formatPhone(rawValue) {
-    // 1. Оставляем только цифры (в том числе из вставленного текста).
     let digits = rawValue.replace(/\D/g, "");
 
-    // 2. Если есть код страны 996 - отделяем его, чтобы не дублировать.
+    // Если пользователь вводит +996 постепенно
+    if (rawValue.trim().startsWith("+") && digits.length <= 3) {
+        return "+" + digits;
+    }
+
+    // Убираем код страны, если он уже введён
     if (digits.startsWith("996")) {
         digits = digits.slice(3);
     }
 
-    // 3. Национальная часть - не больше 9 цифр.
+    // Убираем начальный 0 у 10-значного местного номера
+    if (digits.length === 10 && digits.startsWith("0")) {
+        digits = digits.slice(1);
+    }
+
     digits = digits.slice(0, 9);
 
-    // 4. Очистка поля: нет цифр - нет и префикса.
-    if (digits === "") {
+    if (digits.length === 0) {
         return "";
     }
 
-    // 5. Формируем строку по мере ввода: удаление работает, т.к разделители
-    //    добавляются только тогда, когда за ними уже есть цифры
     let result = `+996 (${digits.slice(0, 3)}`;
+
     if (digits.length > 3) result += `) ${digits.slice(3, 6)}`;
     if (digits.length > 6) result += `-${digits.slice(6, 9)}`;
 
     return result;
 }
-
 phoneField.addEventListener("input", () => {
     phoneField.value = formatPhone(phoneField.value);
 });
-
 // Задание 12. Остальные поля и счётчик
 function validateService() {
     const message = serviceField.value === "" ? "Выберите услугу" : "";
