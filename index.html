@@ -184,6 +184,7 @@
           <button type="button" class="filter-button category" data-category="landing" aria-pressed="false">Лендинги</button>
           <button type="button" class="filter-button category" data-category="shop" aria-pressed="false">Магазины</button>
           <button type="button" class="filter-button category" data-category="app" aria-pressed="false">Приложения</button>
+          <button type="button" class="filter-button favorites-toggle" id="favorites-toggle" aria-pressed="false">♥ Избранное (<span id="favorites-count">0</span>)</button>
         </div>
 
         <div class="select-group">
@@ -327,25 +328,27 @@
           <p class="section-intro">Пример оформления отзыва.</p>
         </div>
 
-        <div class="review-card" id="review-card">
-          <div class="review-stars">★★★★★</div>
-          <blockquote id="review-text">
-            «Аккуратный адаптивный сайт и приятный интерфейс. Отличная учебная работа!»
-          </blockquote>
-          <div class="review-person">
-            <span class="review-avatar">АМ</span>
-            <div>
-              <strong id="review-author">Алина М.</strong>
-              <span id="review-role">Учебный отзыв</span>
+        <div class="reviews-slider" id="reviews-slider">
+          <div class="review-card" id="review-card">
+            <div class="review-stars">★★★★★</div>
+            <blockquote id="review-text">
+              «Аккуратный адаптивный сайт и приятный интерфейс. Отличная учебная работа!»
+            </blockquote>
+            <div class="review-person">
+              <span class="review-avatar">АМ</span>
+              <div>
+                <strong id="review-author">Алина М.</strong>
+                <span id="review-role">Учебный отзыв</span>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div class="review-controls">
-          <span id="review-counter">01 / 03</span>
-          <div>
-            <button type="button" id="prev-review" aria-label="Предыдущий отзыв">←</button>
-            <button type="button" id="next-review" aria-label="Следующий отзыв">→</button>
+          <div class="review-controls">
+            <span id="review-counter">01 / 03</span>
+            <div>
+              <button type="button" id="prev-review" aria-label="Предыдущий отзыв">←</button>
+              <button type="button" id="next-review" aria-label="Следующий отзыв">→</button>
+            </div>
           </div>
         </div>
       </div>
@@ -424,12 +427,14 @@
           </label>
           <small class="field-error" id="agree-error" aria-live="polite"></small>
 
-          <button class="button button-primary" type="submit">
-            Отправить сообщение 
+          <button class="button button-primary" type="submit" id="send-btn">
+            Отправить сообщение
           </button>
 
-          <p class="form-note">Демонстрационная форма: данные обрабатываются локально, без сервера.</p>
-          <p id="form-feedback" aria-live="polite"></p>
+          <p class="form-note">Демонстрационная форма: отправка имитируется локально, без сервера, результат (успех или ошибка) случайный.</p>
+          <div id="form-status" class="form-status" role="status" hidden>
+            <span class="spinner" hidden></span><span id="status-text"></span>
+          </div>
         </form>
       </div>
     </section>
@@ -440,7 +445,7 @@
       <a class="brand" href="#top">
         <span class="brand-mark">G</span> grow<span class="brand-dot">.</span>dev
       </a>
-      <span>Учебный проект · Growing Landing</span>
+      <span>Учебный проект · Growing Landing · Загрузок страницы в этой вкладке: <span id="visit-count">0</span></span>
       <a href="#top">Наверх ↑</a>
     </div>
   </footer>
