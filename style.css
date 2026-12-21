@@ -1750,3 +1750,118 @@ body.dark-theme .favorite-btn:focus-visible {
     opacity: .65;
     cursor: not-allowed;
 }
+
+/* Лабораторная №15: состояния загрузки и Blog */
+
+.load-status {
+  padding: 1rem;
+  margin: 1rem 0;
+  border: 1px solid var(--border);
+  border-radius: .8rem;
+  color: var(--muted);
+  background: var(--soft);
+}
+
+.retry-button {
+  margin: .5rem 0 1rem;
+}
+
+.blog-controls {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.blog-controls input,
+.blog-controls select {
+  min-width: 0;
+  flex: 1;
+  padding: .9rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: .7rem;
+  background: white;
+  color: var(--ink);
+  font: inherit;
+}
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.blog-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.4rem;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  background: var(--white);
+  min-width: 0;
+}
+
+.blog-card h3 {
+  margin: .3rem 0 .7rem;
+  text-transform: capitalize;
+}
+
+.blog-card p {
+  color: var(--muted);
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.blog-author-name {
+  margin-top: auto;
+  font-size: .85rem;
+  font-weight: 800;
+  color: var(--accent) !important;
+}
+
+.blog-card button {
+  align-self: flex-start;
+  padding: .65rem .9rem;
+  border: 1px solid var(--border);
+  border-radius: .6rem;
+  background: var(--soft);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.blog-comments {
+  margin-top: 1rem;
+  padding-top: .8rem;
+  border-top: 1px solid var(--border);
+}
+
+.blog-comment {
+  font-size: .85rem;
+}
+
+body.dark-theme .blog-controls input,
+body.dark-theme .blog-controls select,
+body.dark-theme .blog-card {
+  background: #29283d;
+  color: var(--ink);
+}
+
+body.dark-theme .blog-card button {
+  background: #302e49;
+  color: #eeeefa;
+}
+
+@media (max-width: 900px) {
+  .blog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .blog-controls {
+    flex-direction: column;
+  }
+}

@@ -11,3 +11,13 @@ node_modules/
 # Временные файлы редакторов
 *.tmp
 *.log
+
+# Windows / macOS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Dependencies and temporary files
+node_modules/
+*.tmp
+*.log

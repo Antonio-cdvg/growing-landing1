@@ -45,3 +45,67 @@ git branch -M main
 git remote add origin ССЫЛКА_НА_GITHUB
 git push -u origin main
 cd Growing-Landing
+
+
+# Growing Landing — лабораторная работа №15
+
+Учебный сайт-портфолио.
+
+В лабораторной №15 проект дополнен Fetch API,
+локальными JSON-файлами, ES Modules,
+внешним REST API и подготовкой к публикации на GitHub Pages.
+
+## Технологии
+
+ HTML
+ CSS
+ JavaScript
+ Fetch API
+ JSON
+ Promise.all
+ ES Modules
+ JSONPlaceholder REST API
+ Git
+ GitHub Pages
+
+## Реализовано
+
+- Загрузка проектов, услуг и отзывов из JSON.
+- Универсальные requestJSON() и loadJSON().
+- Параллельная загрузка данных через Promise.all.
+- Состояния Loading, Error, Empty и Success.
+- Повторная загрузка данных.
+- Динамическое создание карточек.
+- Поиск и фильтрация проектов.
+- Сортировка и избранное.
+- Сохранение настроек в LocalStorage.
+- Blog с внешним REST API.
+- Загрузка публикаций и авторов.
+- Поиск и фильтрация публикаций.
+- Загрузка комментариев.
+- Работа с HTTP-методами.
+- Разделение JavaScript на ES Modules.
+
+## Запуск
+
+1. Открыть проект в VS Code.
+2. Запустить index.html через Live Server.
+3. Проверить работу сайта.
+
+Важно: не открывать страницу через file://,
+поскольку Fetch API и ES Modules требуют HTTP-сервера.
+
+Для проверки HTTP-методов откройте api-demo.html.
+
+## Скриншот сайта
+
+После запуска добавьте скриншот главной страницы
+в папку screenshots/home.png.
+
+## Публичная ссылка
+
+После публикации вставьте сюда URL GitHub Pages.
+
+## Автор
+
+Муладжанов Тимур.
