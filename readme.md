@@ -4,8 +4,7 @@
 ## О проекте
 
 Growing Landing - учебный проект сайта-портфолио, созданный в рамках лабораторных работ по веб-разработке.
-[text](https://antonio-cdvg.github.io/growing-landing1/)
-
+[Открыть сайт Growing Landing](https://antonio-cdvg.github.io/growing-landing1/)
 ## Используемые технологии
 
  HTML5
@@ -104,5 +103,3 @@ git push -u origin lab15-from-14
 
 Муладжанов Тимур  
 Группа ПИ 2-26
-
-https://antonio-cdvg.github.io/growing-landing1/
