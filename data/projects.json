@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "Creative Studio",
+    "description": "Лендинг креативного агентства с крупным hero-блоком и портфолио команды.",
+    "category": "landing",
+    "technologies": ["HTML", "CSS"],
+    "rating": 5,
+    "year": 2025,
+    "image": "https://images.openai.com/static-rsc-4/2PBpgC9laMuPd51CiISJPkdt3XX2MsV_1HxnTTi__IwbULh5PTWA7A8Jva78YPkVfjQzOsXb1EuIF_Z_AmeMS2xKciIvYGuOJCp4j4f0F4cCLzivY6wVIFZFEncnAisz62e72Tn6BmgcTHHYZoTebNcgA8kqG7Fsc20YkySfBmMdP2QH1GUQoM5kNyJJIPZp?purpose=fullsize"
+  },
+  {
+    "id": 2,
+    "title": "Coffee Bloom",
+    "description": "Одностраничный сайт кофейни: меню, галерея и интерактивная карта зала.",
+    "category": "landing",
+    "technologies": ["HTML", "CSS", "JavaScript"],
+    "rating": 4,
+    "year": 2024,
+    "image": "https://images.openai.com/static-rsc-4/lRGXNFFn46Pfijtq6mibYCr9gTFg5e9P3VZhvnMhtKD_MQTVvqvDoOjMHJhGAc9MvIjSTXWNjvMwC-pXIYZ3iMoHJihWNLUdMWw39RtAc4LZj3yrtmX8jlk38us1DaRhAHd7aYT07AAZFCuj4FA5o0GyqLFwlVIWpbvfIU6uehpUGiK9eEPbJAMnpyU7oObS?purpose=fullsize"
+  },
+  {
+    "id": 3,
+    "title": "Travel Kyrgyzstan",
+    "description": "Туристический лендинг с маршрутами по Иссык-Кулю и Тянь-Шаню.",
+    "category": "landing",
+    "technologies": ["HTML", "CSS"],
+    "rating": 4,
+    "year": 2026,
+    "image": "images/project-03.png"
+  },
+  {
+    "id": 4,
+    "title": "Fitness Pulse",
+    "description": "Лендинг фитнес-клуба с расписанием тренировок и калькулятором абонемента.",
+    "category": "landing",
+    "technologies": ["HTML", "CSS", "JavaScript"],
+    "rating": 3,
+    "year": 2023,
+    "image": "https://images.openai.com/static-rsc-4/jq1w1aQfXhPUAGLXNdxM_x6X5QfJ6u01z6CveBxbVEim6klgSXi57j2hN5pPIKj_l9RsPEdcUU51yn2s4i5Zocin9fybHL0bjulv29KC81paP3Fny1nYLIVwh9r6meV0e4wYx5Gq9WdBBNjnzCjkS3xkI4_F5t8ZUHU60M-5lFKIfOh7w-wepoe_PbSIqyKO?purpose=fullsize"
+  },
+  {
+    "id": 5,
+    "title": "Book Corner",
+    "description": "Интернет-магазин книг с каталогом, карточками товаров и корзиной.",
+    "category": "shop",
+    "technologies": ["HTML", "CSS", "JavaScript"],
+    "rating": 4,
+    "year": 2025,
+    "image": "https://images.openai.com/static-rsc-4/WS6hwCUTLFZOpWh1QNVDdBSY2eLXka-4W3dZNXFZ5G_tEHJ6dR5r5MvZpcsPi5nc4gQ-Gh1YMu4y8DGtqJWsC_Yrf9o_OmHVv_u511sZHeTnZ5lhvZoCoifysWYavEGy84crqzYSKH-gLbK4jRbV2rR3hAlCsK8M-6euSkNlZss?purpose=inline"
+  },
+  {
+    "id": 6,
+    "title": "Sneaker Drop",
+    "description": "Магазин кроссовок с фильтрами по размеру и динамическим каталогом.",
+    "category": "shop",
+    "technologies": ["HTML", "CSS", "JavaScript", "React"],
+    "rating": 5,
+    "year": 2026,
+    "image": "https://images.openai.com/static-rsc-4/KWHORcmrI6FD18VPM-acGQQ0pp9WsiJ0FtP72UJ02tGUg0Fm_5xb95k5-0g-eU9yYROCTX7IR1mzWwTioHjnlTXX3Pe2XOiYxFeheDNfk293YBm__fDnkjh4e2dkj-6q4NEF5t4U2hSSUeH711CLs0Aa0eeIK3QocR83U3J6ACswK08zIvRH4qPfA5SMzUP1?purpose=fullsize"
+  },
+  {
+    "id": 7,
+    "title": "Eco Market",
+    "description": "Витрина эко-товаров с адаптивной сеткой и страницей оформления заказа.",
+    "category": "shop",
+    "technologies": ["HTML", "CSS"],
+    "rating": 3,
+    "year": 2024,
+    "image": "https://images.openai.com/static-rsc-4/NGJNII32IXwsQvNfdicAizNXONw3ZZIVw7ZNTlUosyEREayi6Mm7GAvtFkToiuHDX0aQUQWCzjBys2JryFw5CvdPqwG1UDIEO8nkXKcVExhMIO4rtpPr2DLEi9sLRUCaWn-BOm4Dt024LpKOqmYlL8COOQL0bUXO8l9SHaEhNRevYYr031nWLrZgtMQ3Sbf8?purpose=fullsize"
+  },
+  {
+    "id": 8,
+    "title": "Tech Gadgets",
+    "description": "Магазин электроники со сравнением товаров и избранным.",
+    "category": "shop",
+    "technologies": ["HTML", "CSS", "JavaScript", "React"],
+    "rating": 4,
+    "year": 2025,
+    "image": "https://images.openai.com/static-rsc-4/MdBGjCpU6rge63Wu-4kioNiW-sT1qpn5rWpxZf-KF1fnMJEUN0BlD023GPhJD1sYvr9oxgiK47t3-Opx2fKZ6n6q_Yt-cBkB8p6oL754faqQTJSQgIiUlHpaS2I0k-gUZApF6jcLSKy5xUBakOinGB8RHvj9h5RvHz3pbzh_i3c?purpose=inline"
+  },
+  {
+    "id": 9,
+    "title": "Task Planner",
+    "description": "Планировщик задач с категориями, отметкой выполнения и счётчиком.",
+    "category": "app",
+    "technologies": ["HTML", "CSS", "JavaScript"],
+    "rating": 5,
+    "year": 2025,
+    "image": "https://images.openai.com/static-rsc-4/KWcw1pBj-_xmQbBVssdsLuBuRZatHWxge8W8JqFQQtU-RDW-G1WhnhAOe8QtNLvMNvOSJYUZ8Kp0o8PPATwPWDIchfP6Tj3gYA_n4J5wBAtyW2ViB8FVuzQlNZMH1XEG6qF0hI-SCEStOMb37-SFjFn-iinicKtV8c2ocWhhGI7RG4FTLvu-e9sVXSjSAN2O?purpose=fullsize"
+  },
+  {
+    "id": 10,
+    "title": "Weather Now",
+    "description": "Приложение погоды с прогнозом на неделю и переключением единиц.",
+    "category": "app",
+    "technologies": ["HTML", "CSS", "JavaScript", "React"],
+    "rating": 4,
+    "year": 2026,
+    "image": "https://images.openai.com/static-rsc-4/ljOOEwOufct6J70TOOu-7VbVkt6M1EUvVg7Wj2R0-R7h114BZkGII73gtL1jW3RWG1N3qzU1gY5EmNW8uoVY3BGOK46oGnk4UDfdO1wH0O3z6e7L-CdCdki5HkLa1bWsutWCEkLfFeMCdpUtyEATPK3FhfOiv1Tq33u5_9GW5Os?purpose=inline"
+  },
+  {
+    "id": 11,
+    "title": "Budget Tracker",
+    "description": "Трекер личных расходов с диаграммой по категориям и месячным лимитом.",
+    "category": "app",
+    "technologies": ["HTML", "CSS", "JavaScript", "React"],
+    "rating": 5,
+    "year": 2024,
+    "image": "https://images.openai.com/static-rsc-4/m4RtayGIwnlP-0PFBF3KZ54IaFIsNq2p-M8GkEDlBTReC1mnCyKydXV3DZiBzBKlRY_5HI5BPA3HCuphXRtsuqGkOhKAxrRPoel5fLEc7tjaZ0NVvn5fTa2CZrcBYNK-4nAR-pdwsNZ-9A4PrAcNeoojaZhUa8AkTeYiKk6RHPJ8o2mgX_oO6dNBzpQ081xG?purpose=fullsize"
+  },
+  {
+    "id": 12,
+    "title": "Quiz Master",
+    "description": "Викторина с таймером, подсчётом баллов и итоговой таблицей результатов.",
+    "category": "app",
+    "technologies": ["HTML", "CSS", "JavaScript"],
+    "rating": 3,
+    "year": 2023,
+    "image": "https://images.openai.com/static-rsc-4/rpn0FjuEebe9C5L3jhfJOgJvPRGSh7XS-RhBtR5GCvd9J6878BOmo0xPPaTA3giqq9GnRCJyNoNrxnz_X7QpQeDdnE0-iKbHBrJOigYL4Df7l8aTyfFVhAKzZreDzniEjas816YCW6hJTYCYdpZIk_GXqpJVn1bUsqn0iEpR_ERc5BhfFGkRuG6R4Rq3UXTd?purpose=fullsize"
+  }
+]
