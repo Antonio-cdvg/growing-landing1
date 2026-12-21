@@ -4,7 +4,7 @@
 ## О проекте
 
 Growing Landing - учебный проект сайта-портфолио, созданный в рамках лабораторных работ по веб-разработке.
-https://antonio-cdvg.github.io/growing-landing1/
+[text](https://antonio-cdvg.github.io/growing-landing1/)
 
 ## Используемые технологии
 
