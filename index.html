@@ -7,7 +7,11 @@
   <meta name="description" content="Growing Landing — портфолио веб-разработчика">
   <title>Growing Landing</title>
   <link rel="stylesheet" href="style.css">
+<<<<<<< HEAD
   <script type="module" src="js/main.js"></script>
+=======
+<script type="module" src="js/main.js"></script>
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
 </head>
 <body>
   <header class="header" id="top">
@@ -143,8 +147,14 @@
             Карточки услуг создаются динамически из массива JavaScript.
           </p>
         </div>
+<<<<<<< HEAD
         <p class="load-status" id="services-status" role="status" hidden></p>
         <div class="cards" id="services-list"></div>
+=======
+        <p class="content-status" id="services-status" role="status" hidden></p>
+        <button class="button button-outline content-retry" type="button" hidden>Повторить загрузку</button>
+        <div class="cards" id="services-list" hidden></div>
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
       </div>
     </section>
 
@@ -202,10 +212,17 @@
         </div>
       </div>
 
+      <p class="content-status" id="projects-status" role="status" hidden></p>
+      <button class="button button-outline content-retry" type="button" hidden>Повторить загрузку</button>
       <p class="projects-count" id="count" aria-live="polite"></p>
+<<<<<<< HEAD
       <p class="load-status" id="projects-status" role="status" hidden></p>
       <button class="button button-outline retry-button" id="content-retry" type="button" hidden>Повторить загрузку</button>
       <div class="projects-grid" id="projects-list"></div>
+=======
+
+      <div class="projects-grid" id="projects-list" hidden></div>
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
 
       <div class="empty-state hidden" id="empty-state">
         <strong>Проекты не найдены</strong>
@@ -216,6 +233,7 @@
       </div>
     </section>
 
+<<<<<<< HEAD
     <section class="section section-soft" id="blog">
       <div class="container">
         <div class="section-heading">
@@ -235,6 +253,33 @@
         <button id="blog-retry" class="button button-outline retry-button" type="button" hidden>Повторить</button>
         <div id="blog-list" class="blog-grid"></div>
         <button id="blog-more" class="button button-outline" type="button" hidden>Показать ещё</button>
+=======
+    <section class="section container" id="blog">
+      <div class="section-heading">
+        <div>
+          <p class="section-label">04 / Блог</p>
+          <h2>Заметки и <em>публикации.</em></h2>
+        </div>
+        <p class="section-intro">Публикации, авторы и комментарии загружаются из JSONPlaceholder через Fetch API.</p>
+      </div>
+      <div class="blog-controls">
+        <label class="blog-search-field" for="blog-search">Поиск публикаций</label>
+        <input id="blog-search" type="search" placeholder="Введите заголовок публикации" autocomplete="off">
+        <label class="blog-author-field" for="blog-author">Автор</label>
+        <select id="blog-author" aria-label="Фильтр по автору">
+          <option value="all">Все авторы</option>
+        </select>
+      </div>
+      <p id="blog-status" class="content-status" role="status" hidden></p>
+      <button id="blog-retry" class="button button-outline" type="button" hidden>Повторить</button>
+      <div id="blog-list" class="blog-grid"></div>
+      <button id="blog-more" class="button button-primary blog-more" type="button" hidden>Показать ещё</button>
+      <div class="api-demo">
+        <h3>Проверка HTTP-методов</h3>
+        <p>Запусти учебную проверку GET, POST, PUT, PATCH и DELETE. Запросы не выполняются автоматически при открытии сайта.</p>
+        <button id="api-demo" class="button button-outline" type="button">Проверить HTTP-методы</button>
+        <p id="api-demo-output" role="status" aria-live="polite"></p>
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
       </div>
     </section>
 
@@ -315,6 +360,7 @@
           </div>
           <p class="section-intro">Пример оформления отзыва.</p>
         </div>
+<<<<<<< HEAD
         <p class="load-status" id="reviews-status" role="status" hidden></p>
         <div class="reviews-slider" id="reviews-slider">
           <div class="review-card" id="review-card">
@@ -335,6 +381,33 @@
             <div>
               <button type="button" id="prev-review" aria-label="Предыдущий отзыв">←</button>
               <button type="button" id="next-review" aria-label="Следующий отзыв">→</button>
+=======
+
+        <p id="reviews-status" class="content-status" role="status" hidden></p>
+        <button class="button button-outline content-retry" type="button" hidden>Повторить загрузку</button>
+        <div id="reviews-content">
+          <div class="reviews-slider" id="reviews-slider">
+            <div class="review-card" id="review-card">
+              <div class="review-stars">★★★★★</div>
+              <blockquote id="review-text">
+                «Аккуратный адаптивный сайт и приятный интерфейс. Отличная учебная работа!»
+              </blockquote>
+              <div class="review-person">
+                <span class="review-avatar">АМ</span>
+                <div>
+                  <strong id="review-author">Алина М.</strong>
+                  <span id="review-role">Учебный отзыв</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="review-controls">
+              <span id="review-counter">01 / 03</span>
+              <div>
+                <button type="button" id="prev-review" aria-label="Предыдущий отзыв">←</button>
+                <button type="button" id="next-review" aria-label="Следующий отзыв">→</button>
+              </div>
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
             </div>
           </div>
         </div>

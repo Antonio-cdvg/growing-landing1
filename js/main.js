@@ -1,4 +1,5 @@
 
+<<<<<<< HEAD
 import { initTheme } from "./theme.js";
 import { initFAQ } from "./faq.js";
 import { initForm } from "./form.js";
@@ -114,3 +115,15 @@ init().catch(error => {
     error
   );
 });
+=======
+import { reload } from "./content.js";
+import { loadBlog } from "./blog.js";
+import "./api-demo.js";
+
+// Независимый запуск: ошибка внешнего Blog не мешает локальным данным.
+async function init() {
+    await Promise.allSettled([reload(), loadBlog()]);
+}
+
+init();
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)

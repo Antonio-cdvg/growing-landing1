@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 
+=======
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
 [
   {
     "id": 1,
@@ -8,7 +11,11 @@
     "technologies": ["HTML", "CSS"],
     "rating": 5,
     "year": 2025,
+<<<<<<< HEAD
     "image": "images/project-01.svg"
+=======
+    "image": "https://images.openai.com/static-rsc-4/2PBpgC9laMuPd51CiISJPkdt3XX2MsV_1HxnTTi__IwbULh5PTWA7A8Jva78YPkVfjQzOsXb1EuIF_Z_AmeMS2xKciIvYGuOJCp4j4f0F4cCLzivY6wVIFZFEncnAisz62e72Tn6BmgcTHHYZoTebNcgA8kqG7Fsc20YkySfBmMdP2QH1GUQoM5kNyJJIPZp?purpose=fullsize"
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
   },
   {
     "id": 2,
@@ -18,7 +25,11 @@
     "technologies": ["HTML", "CSS", "JavaScript"],
     "rating": 4,
     "year": 2024,
+<<<<<<< HEAD
     "image": "images/project-02.svg"
+=======
+    "image": "https://images.openai.com/static-rsc-4/lRGXNFFn46Pfijtq6mibYCr9gTFg5e9P3VZhvnMhtKD_MQTVvqvDoOjMHJhGAc9MvIjSTXWNjvMwC-pXIYZ3iMoHJihWNLUdMWw39RtAc4LZj3yrtmX8jlk38us1DaRhAHd7aYT07AAZFCuj4FA5o0GyqLFwlVIWpbvfIU6uehpUGiK9eEPbJAMnpyU7oObS?purpose=fullsize"
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
   },
   {
     "id": 3,
@@ -28,7 +39,11 @@
     "technologies": ["HTML", "CSS"],
     "rating": 4,
     "year": 2026,
+<<<<<<< HEAD
     "image": "images/project-03.svg"
+=======
+    "image": "images/project-03.png"
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
   },
   {
     "id": 4,
@@ -38,17 +53,29 @@
     "technologies": ["HTML", "CSS", "JavaScript"],
     "rating": 3,
     "year": 2023,
+<<<<<<< HEAD
     "image": "images/project-04.svg"
+=======
+    "image": "https://images.openai.com/static-rsc-4/jq1w1aQfXhPUAGLXNdxM_x6X5QfJ6u01z6CveBxbVEim6klgSXi57j2hN5pPIKj_l9RsPEdcUU51yn2s4i5Zocin9fybHL0bjulv29KC81paP3Fny1nYLIVwh9r6meV0e4wYx5Gq9WdBBNjnzCjkS3xkI4_F5t8ZUHU60M-5lFKIfOh7w-wepoe_PbSIqyKO?purpose=fullsize"
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
   },
   {
     "id": 5,
     "title": "Book Corner",
+<<<<<<< HEAD
     "description": "Интернет-магазин книг с каталогом товаров и корзиной.",
+=======
+    "description": "Интернет-магазин книг с каталогом, карточками товаров и корзиной.",
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
     "category": "shop",
     "technologies": ["HTML", "CSS", "JavaScript"],
     "rating": 4,
     "year": 2025,
+<<<<<<< HEAD
     "image": "images/project-05.svg"
+=======
+    "image": "https://images.openai.com/static-rsc-4/WS6hwCUTLFZOpWh1QNVDdBSY2eLXka-4W3dZNXFZ5G_tEHJ6dR5r5MvZpcsPi5nc4gQ-Gh1YMu4y8DGtqJWsC_Yrf9o_OmHVv_u511sZHeTnZ5lhvZoCoifysWYavEGy84crqzYSKH-gLbK4jRbV2rR3hAlCsK8M-6euSkNlZss?purpose=inline"
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
   },
   {
     "id": 6,
@@ -58,17 +85,29 @@
     "technologies": ["HTML", "CSS", "JavaScript", "React"],
     "rating": 5,
     "year": 2026,
+<<<<<<< HEAD
     "image": "images/project-06.svg"
+=======
+    "image": "https://images.openai.com/static-rsc-4/KWHORcmrI6FD18VPM-acGQQ0pp9WsiJ0FtP72UJ02tGUg0Fm_5xb95k5-0g-eU9yYROCTX7IR1mzWwTioHjnlTXX3Pe2XOiYxFeheDNfk293YBm__fDnkjh4e2dkj-6q4NEF5t4U2hSSUeH711CLs0Aa0eeIK3QocR83U3J6ACswK08zIvRH4qPfA5SMzUP1?purpose=fullsize"
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
   },
   {
     "id": 7,
     "title": "Eco Market",
+<<<<<<< HEAD
     "description": "Витрина эко-товаров с адаптивной сеткой и страницей заказа.",
+=======
+    "description": "Витрина эко-товаров с адаптивной сеткой и страницей оформления заказа.",
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
     "category": "shop",
     "technologies": ["HTML", "CSS"],
     "rating": 3,
     "year": 2024,
+<<<<<<< HEAD
     "image": "images/project-07.svg"
+=======
+    "image": "https://images.openai.com/static-rsc-4/NGJNII32IXwsQvNfdicAizNXONw3ZZIVw7ZNTlUosyEREayi6Mm7GAvtFkToiuHDX0aQUQWCzjBys2JryFw5CvdPqwG1UDIEO8nkXKcVExhMIO4rtpPr2DLEi9sLRUCaWn-BOm4Dt024LpKOqmYlL8COOQL0bUXO8l9SHaEhNRevYYr031nWLrZgtMQ3Sbf8?purpose=fullsize"
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
   },
   {
     "id": 8,
@@ -78,46 +117,84 @@
     "technologies": ["HTML", "CSS", "JavaScript", "React"],
     "rating": 4,
     "year": 2025,
+<<<<<<< HEAD
     "image": "images/project-08.svg"
+=======
+    "image": "https://images.openai.com/static-rsc-4/MdBGjCpU6rge63Wu-4kioNiW-sT1qpn5rWpxZf-KF1fnMJEUN0BlD023GPhJD1sYvr9oxgiK47t3-Opx2fKZ6n6q_Yt-cBkB8p6oL754faqQTJSQgIiUlHpaS2I0k-gUZApF6jcLSKy5xUBakOinGB8RHvj9h5RvHz3pbzh_i3c?purpose=inline"
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
   },
   {
     "id": 9,
     "title": "Task Planner",
+<<<<<<< HEAD
     "description": "Планировщик задач с категориями и отметкой выполнения.",
+=======
+    "description": "Планировщик задач с категориями, отметкой выполнения и счётчиком.",
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
     "category": "app",
     "technologies": ["HTML", "CSS", "JavaScript"],
     "rating": 5,
     "year": 2025,
+<<<<<<< HEAD
     "image": "images/project-09.svg"
+=======
+    "image": "https://images.openai.com/static-rsc-4/KWcw1pBj-_xmQbBVssdsLuBuRZatHWxge8W8JqFQQtU-RDW-G1WhnhAOe8QtNLvMNvOSJYUZ8Kp0o8PPATwPWDIchfP6Tj3gYA_n4J5wBAtyW2ViB8FVuzQlNZMH1XEG6qF0hI-SCEStOMb37-SFjFn-iinicKtV8c2ocWhhGI7RG4FTLvu-e9sVXSjSAN2O?purpose=fullsize"
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
   },
   {
     "id": 10,
     "title": "Weather Now",
+<<<<<<< HEAD
     "description": "Приложение погоды с прогнозом на неделю.",
+=======
+    "description": "Приложение погоды с прогнозом на неделю и переключением единиц.",
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
     "category": "app",
     "technologies": ["HTML", "CSS", "JavaScript", "React"],
     "rating": 4,
     "year": 2026,
+<<<<<<< HEAD
     "image": "images/project-10.svg"
+=======
+    "image": "https://images.openai.com/static-rsc-4/ljOOEwOufct6J70TOOu-7VbVkt6M1EUvVg7Wj2R0-R7h114BZkGII73gtL1jW3RWG1N3qzU1gY5EmNW8uoVY3BGOK46oGnk4UDfdO1wH0O3z6e7L-CdCdki5HkLa1bWsutWCEkLfFeMCdpUtyEATPK3FhfOiv1Tq33u5_9GW5Os?purpose=inline"
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
   },
   {
     "id": 11,
     "title": "Budget Tracker",
+<<<<<<< HEAD
     "description": "Трекер расходов с диаграммой по категориям.",
+=======
+    "description": "Трекер личных расходов с диаграммой по категориям и месячным лимитом.",
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
     "category": "app",
     "technologies": ["HTML", "CSS", "JavaScript", "React"],
     "rating": 5,
     "year": 2024,
+<<<<<<< HEAD
     "image": "images/project-11.svg"
+=======
+    "image": "https://images.openai.com/static-rsc-4/m4RtayGIwnlP-0PFBF3KZ54IaFIsNq2p-M8GkEDlBTReC1mnCyKydXV3DZiBzBKlRY_5HI5BPA3HCuphXRtsuqGkOhKAxrRPoel5fLEc7tjaZ0NVvn5fTa2CZrcBYNK-4nAR-pdwsNZ-9A4PrAcNeoojaZhUa8AkTeYiKk6RHPJ8o2mgX_oO6dNBzpQ081xG?purpose=fullsize"
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
   },
   {
     "id": 12,
     "title": "Quiz Master",
+<<<<<<< HEAD
     "description": "Викторина с таймером и подсчётом баллов.",
+=======
+    "description": "Викторина с таймером, подсчётом баллов и итоговой таблицей результатов.",
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
     "category": "app",
     "technologies": ["HTML", "CSS", "JavaScript"],
     "rating": 3,
     "year": 2023,
+<<<<<<< HEAD
     "image": "images/project-12.svg"
   }
 ]
+=======
+    "image": "https://images.openai.com/static-rsc-4/rpn0FjuEebe9C5L3jhfJOgJvPRGSh7XS-RhBtR5GCvd9J6878BOmo0xPPaTA3giqq9GnRCJyNoNrxnz_X7QpQeDdnE0-iKbHBrJOigYL4Df7l8aTyfFVhAKzZreDzniEjas816YCW6hJTYCYdpZIk_GXqpJVn1bUsqn0iEpR_ERc5BhfFGkRuG6R4Rq3UXTd?purpose=fullsize"
+  }
+]
+>>>>>>> 6443ede (Добавил 15 лабораторную работу)
